@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="195" viewBox="0 0 1000 195" role="img" aria-label="frametime.h · C99">
+<rect width="1000" height="195" rx="18" fill="#101722"/>
+<path d="M0 59H22L33 31L53 86L76 6L93 59H122" transform="translate(54 55)" fill="none" stroke="#63edc0" stroke-width="7" stroke-linejoin="round"/>
+<text x="226" y="112" fill="#f5f7fb" font-family="Verdana,sans-serif" font-weight="bold" font-size="63">frametime.h</text>
+<text x="230" y="153" font-family="monospace" font-size="18" letter-spacing="3" fill="#63edc0">SRKTNC / C99</text>
+</svg>
