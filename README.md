@@ -6,6 +6,18 @@
 
 Measure frame times, percentiles and missed budgets with a fixed 256-frame window.
 
+## Package installation
+
+With [Homebrew](https://github.com/srktnc/homebrew-packages#homebrew), review the [formula](https://github.com/srktnc/homebrew-packages/blob/main/Formula/frametime.rb) before trusting it.
+
+```sh
+brew tap srktnc/packages
+brew trust --formula srktnc/packages/frametime
+brew install srktnc/packages/frametime
+```
+
+Use the include directory at `$(brew --prefix srktnc/packages/frametime)/include`.
+
 ## Quick start
 
 Copy `frametime.h` into your include directory. Define the implementation in exactly one C99 or C++ translation unit. No heap or external dependencies.
